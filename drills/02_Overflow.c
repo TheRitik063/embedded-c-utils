@@ -19,5 +19,7 @@ int main(){
     uint8_t f = c+d; // The result of adding two uint8_t values is promoted to int(before adding), which can hold larger values. The result is 300, which does not fit in a uint8_t, so it wraps around to 44 (300 - 256 = 44).
     printf("f = %u\n", f);
 
+
+
     return 0;
 }
